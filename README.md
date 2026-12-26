@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+Hi, I'm Subham!  <br>
+I am an MCA Student at GITAM Deemed University focused on front-end development. 
+I have learned HTML, CSS, JavaScript, and SQL, completed React.js and Node.js, and 
+I am now exploring Next.js while studying Java to strengthen my core programming foundation.  <br>
+
 <!--
 **REDLINERSUBHAM/REDLINERSUBHAM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
